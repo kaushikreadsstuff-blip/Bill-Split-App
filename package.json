@@ -1,0 +1,7 @@
+{
+  "name": "bill-split",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Receipt-style bill splitter with AI receipt scanning",
+  "engines": { "node": ">=18" }
+}
